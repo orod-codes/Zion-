@@ -1,0 +1,29 @@
+node_modules/
+
+# Node modules
+# Environment files
+.env
+env-template.txt
+
+# Build / dependency artifacts
+dist/
+build/
+coverage/
+
+# SQLite DB
+database.sqlite
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+thumbs.db
+
+# Media / uploads
+uploads/
+f.mp4
+
+# Editor
+.vscode/
