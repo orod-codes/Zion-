@@ -1,0 +1,56 @@
+# Copy this file to .env and update the values as needed
+
+# Server Configuration
+NODE_ENV=development
+PORT=3000
+
+# Database Configuration (SQLite for development)
+DB_DIALECT=sqlite
+DB_NAME=fms_database
+
+# JWT Configuration
+JWT_SECRET=your_super_secret_jwt_key_here_change_in_production
+JWT_EXPIRES_IN=24h
+JWT_REFRESH_EXPIRES_IN=7d
+
+# Redis Configuration (optional for development)
+REDIS_HOST=localhost
+REDIS_PORT=6379
+
+# Email Configuration (optional)
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=
+SMTP_PASS=
+
+# SMS Configuration (optional)
+TWILIO_ACCOUNT_SID=
+TWILIO_AUTH_TOKEN=
+TWILIO_PHONE_NUMBER=
+
+# Payment APIs (optional)
+TELEBIRR_API_KEY=
+TELEBIRR_MERCHANT_ID=
+MPESA_CONSUMER_KEY=
+MPESA_CONSUMER_SECRET=
+CBE_BIRR_API_KEY=
+
+# Weather API (optional)
+WEATHER_API_KEY=
+WEATHER_BASE_URL=https://api.openweathermap.org/data/2.5
+
+# AI Microservice (optional)
+AI_SERVICE_URL=http://localhost:5000
+AI_SERVICE_API_KEY=
+
+# File Upload
+MAX_FILE_SIZE=10485760
+UPLOAD_PATH=./uploads
+
+# Rate Limiting
+RATE_LIMIT_WINDOW_MS=900000
+RATE_LIMIT_MAX_REQUESTS=100
+
+# Logging
+LOG_LEVEL=info
+LOG_FILE=./logs/app.log
